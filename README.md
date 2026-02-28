@@ -41,7 +41,7 @@ node scripts/repo-detail.mjs "microsoft/autogen"
 | `--limit` | 返回结果数 | 10 |
 | `--output` | 输出格式 | table |
 
-## 在 Multi-Agent Research 中使用
+## 使用
 
 ```javascript
 // Intel Agent 调用示例
